@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced Network Monitoring Dashboard</title>
+<style>
+body{margin:0;padding:28px;background:#101827;color:#e5e7eb;font-family:Arial,sans-serif}
+h1{margin-bottom:6px}.muted{color:#9ca3af}
+.cards,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin:22px 0}
+.card,section{background:#1f2937;border:1px solid #374151;border-radius:12px;padding:18px}
+.card strong{display:block;font-size:27px;color:#60a5fa;margin-top:10px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+td,th{text-align:left;padding:10px;border-bottom:1px solid #374151;overflow-wrap:anywhere}
+th{color:#93c5fd}
+.good{color:#4ade80}.bad{color:#f87171}
+footer{margin-top:25px;color:#9ca3af;font-size:13px}
+</style>
+</head>
+<body>
+<h1>Advanced Network Monitoring Dashboard</h1>
+<p class="muted">Generated: 2026-12-02 15:58:37</p>
+<p class="muted">PCAP: captures/v2/network_20261202_155811.pcap</p>
+
+<div class="cards">
+<div class="card">Network status<strong class="good">Online</strong></div>
+<div class="card">Average latency<strong>276.663 ms</strong></div>
+<div class="card">Packet loss<strong>0.0%</strong></div>
+<div class="card">Packets captured<strong>40</strong></div>
+<div class="card">TCP connections<strong>1</strong></div>
+</div>
+
+<div class="grid">
+<section><h2>Protocol distribution</h2><table><tr><th>Protocol</th><th>Packets</th></tr><tr><td>TCP</td><td>28</td></tr><tr><td>ICMP</td><td>10</td></tr><tr><td>Other</td><td>2</td></tr></table></section>
+<section><h2>TCP flags</h2><table><tr><th>Flag</th><th>Count</th></tr><tr><td>ACK</td><td>27</td></tr><tr><td>FIN</td><td>2</td></tr><tr><td>SYN</td><td>1</td></tr><tr><td>SYN-ACK</td><td>1</td></tr><tr><td>RST</td><td>0</td></tr></table></section>
+<section><h2>Network endpoints</h2><table><tr><th>Endpoint</th><th>Packets</th></tr><tr><td>172.23.43.185:53252 → 172.66.147.243:443</td><td>14</td></tr><tr><td>172.66.147.243:443 → 172.23.43.185:53252</td><td>14</td></tr><tr><td>172.23.43.185 → 1.1.1.1</td><td>5</td></tr><tr><td>1.1.1.1 → 172.23.43.185</td><td>5</td></tr></table></section>
+<section><h2>DNS queries observed</h2><table><tr><th>Query name</th><th>Count</th></tr><tr><td colspan='2'>No data captured</td></tr></table></section>
+</div>
+<footer>Packet data comes from the selected PCAP. Performance metrics come from the latest saved network-monitor report. DNS metrics include only visible DNS queries.</footer>
+</body>
+</html>

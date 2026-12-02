@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+*.pyc
+captures/*.pcap
+captures/*.pcapng
+reports/*.json
+reports/*.md
+!captures/.gitkeep
+!reports/.gitkeep
+!screenshots/.gitkeep
+
+# Ignore packet captures and generated monitoring data
+*.pcap
+*.pcapng
+reports/**/*.json
